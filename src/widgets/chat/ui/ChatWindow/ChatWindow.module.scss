@@ -1,0 +1,75 @@
+// src/widgets/chat/ui/ChatWindow/ChatWindow.module.scss
+.chatWindow {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: white;
+}
+
+.noChannelSelected {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  background-color: #f8f9fa;
+}
+
+.welcomeMessage {
+  text-align: center;
+  color: #6c757d;
+
+  h2 {
+    margin-bottom: 8px;
+    color: #495057;
+    font-size: 1.5rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+}
+
+.chatHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid #e9ecef;
+  background-color: white;
+}
+
+.channelHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  h2 {
+    margin: 0;
+    color: #333;
+    font-size: 1.25rem;
+  }
+}
+
+.connectionStatus {
+  .statusConnected {
+    color: #28a745;
+    font-size: 12px;
+    font-weight: 500;
+    padding: 2px 8px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+  }
+}
+
+.messagesContainer {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  background-color: #f8f9fa;
+}
+
+.messageInputContainer {
+  padding: 20px;
+  border-top: 1px solid #e9ecef;
+  background-color: white;
+}

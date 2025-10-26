@@ -1,0 +1,73 @@
+// src/features/channel-management/ui/ChannelList/ChannelList.module.scss
+.channelList {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.channelItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  border: 1px solid transparent;
+
+  &:hover {
+    background-color: #e9ecef;
+  }
+
+  &.active {
+    background-color: #e7f3ff;
+    border-color: #007bff;
+  }
+}
+
+.channelInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.channelName {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.participantCount {
+  font-size: 12px;
+  color: #6c757d;
+}
+
+.creatorBadge {
+  font-size: 10px;
+  background-color: #28a745;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  color: #6c757d;
+
+  p {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+
+  span {
+    font-size: 12px;
+  }
+}
